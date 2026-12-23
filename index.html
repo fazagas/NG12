@@ -33,7 +33,26 @@ body {
 h1 {
     font-size: clamp(28px, 6vw, 45px);
     line-height: 1.5;
+    margin-bottom: 40px;
     text-shadow: 0 0 15px #00c6ff;
+}
+
+button {
+    padding: 16px 45px;
+    border: none;
+    border-radius: 30px;
+    background: #00c6ff;
+    color: #141e30;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: white;
+    transform: scale(1.08);
+    box-shadow: 0 0 25px #00c6ff;
 }
 
 @keyframes appear {
@@ -52,7 +71,13 @@ h1 {
 <body>
 
 <div class="container">
-    <h1>Загляните внутрь цилиндра</h1>
+
+    <h1>Загляните внутрь цилиндра.</h1>
+
+    <button onclick="window.location.href='https://fazagas.github.io/NG11/'">
+        ← НАЗАД
+    </button>
+
 </div>
 
 </body>
